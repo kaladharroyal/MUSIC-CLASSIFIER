@@ -1,0 +1,222 @@
+=== Classification Reports (Seed 44) ===
+
+
+--- Logistic Regression ---
+              precision    recall  f1-score   support
+
+       blues       0.62      0.67      0.65        15
+   classical       0.79      1.00      0.88        15
+     country       0.67      0.67      0.67        15
+       disco       0.40      0.40      0.40        15
+      hiphop       0.67      0.80      0.73        15
+        jazz       0.92      0.80      0.86        15
+       metal       0.85      0.79      0.81        14
+         pop       0.80      0.86      0.83        14
+      reggae       0.71      0.80      0.75        15
+        rock       0.43      0.20      0.27        15
+
+    accuracy                           0.70       148
+   macro avg       0.69      0.70      0.68       148
+weighted avg       0.68      0.70      0.68       148
+
+
+--- Random Forest ---
+              precision    recall  f1-score   support
+
+       blues       0.85      0.73      0.79        15
+   classical       0.83      1.00      0.91        15
+     country       0.71      0.67      0.69        15
+       disco       0.40      0.40      0.40        15
+      hiphop       0.73      0.73      0.73        15
+        jazz       0.73      0.73      0.73        15
+       metal       0.86      0.86      0.86        14
+         pop       0.83      0.71      0.77        14
+      reggae       0.62      0.67      0.65        15
+        rock       0.56      0.60      0.58        15
+
+    accuracy                           0.71       148
+   macro avg       0.71      0.71      0.71       148
+weighted avg       0.71      0.71      0.71       148
+
+
+--- XGBoost 30s ---
+              precision    recall  f1-score   support
+
+       blues       0.64      0.60      0.62        15
+   classical       0.88      1.00      0.94        15
+     country       0.65      0.73      0.69        15
+       disco       0.31      0.33      0.32        15
+      hiphop       0.71      0.67      0.69        15
+        jazz       0.77      0.67      0.71        15
+       metal       0.86      0.86      0.86        14
+         pop       0.75      0.86      0.80        14
+      reggae       0.60      0.60      0.60        15
+        rock       0.50      0.40      0.44        15
+
+    accuracy                           0.67       148
+   macro avg       0.67      0.67      0.67       148
+weighted avg       0.67      0.67      0.67       148
+
+
+--- XGBoost 3s (Track-Aggregated) ---
+              precision    recall  f1-score   support
+
+       blues       0.93      0.87      0.90        15
+   classical       0.83      1.00      0.91        15
+     country       0.81      0.87      0.84        15
+       disco       0.44      0.53      0.48        15
+      hiphop       0.86      0.80      0.83        15
+        jazz       0.92      0.80      0.86        15
+       metal       1.00      0.86      0.92        14
+         pop       0.85      0.79      0.81        14
+      reggae       0.80      0.80      0.80        15
+        rock       0.80      0.80      0.80        15
+
+    accuracy                           0.81       148
+   macro avg       0.82      0.81      0.82       148
+weighted avg       0.82      0.81      0.81       148
+
+
+--- AcousticRatio MLP ---
+              precision    recall  f1-score   support
+
+       blues       0.86      0.80      0.83        15
+   classical       0.78      0.93      0.85        15
+     country       0.75      0.80      0.77        15
+       disco       0.47      0.60      0.53        15
+      hiphop       0.78      0.93      0.85        15
+        jazz       0.85      0.73      0.79        15
+       metal       0.91      0.71      0.80        14
+         pop       0.86      0.86      0.86        14
+      reggae       0.75      0.80      0.77        15
+        rock       0.67      0.40      0.50        15
+
+    accuracy                           0.76       148
+   macro avg       0.77      0.76      0.75       148
+weighted avg       0.76      0.76      0.75       148
+
+--- CNN ---
+              precision    recall  f1-score   support
+
+       blues       1.00      0.87      0.93        15
+   classical       0.75      1.00      0.86        15
+     country       1.00      0.80      0.89        15
+       disco       0.87      0.87      0.87        15
+      hiphop       0.88      1.00      0.94        15
+        jazz       0.87      0.87      0.87        15
+       metal       1.00      0.86      0.92        14
+         pop       0.92      0.86      0.89        14
+      reggae       0.93      0.87      0.90        15
+        rock       0.76      0.87      0.81        15
+
+    accuracy                           0.89       148
+   macro avg       0.90      0.88      0.89       148
+weighted avg       0.90      0.89      0.89       148
+
+--- CRNN ---
+              precision    recall  f1-score   support
+
+       blues       1.00      0.73      0.85        15
+   classical       0.71      1.00      0.83        15
+     country       0.92      0.80      0.86        15
+       disco       0.85      0.73      0.79        15
+      hiphop       0.81      0.87      0.84        15
+        jazz       0.86      0.80      0.83        15
+       metal       0.92      0.86      0.89        14
+         pop       0.63      0.86      0.73        14
+      reggae       0.93      0.87      0.90        15
+        rock       0.71      0.67      0.69        15
+
+    accuracy                           0.82       148
+   macro avg       0.84      0.82      0.82       148
+weighted avg       0.84      0.82      0.82       148
+
+--- Base_Stacking (meta-learner fit on validation set) ---
+              precision    recall  f1-score   support
+
+       blues       1.00      0.93      0.97        15
+   classical       0.88      1.00      0.94        15
+     country       1.00      0.87      0.93        15
+       disco       0.80      0.80      0.80        15
+      hiphop       0.88      1.00      0.94        15
+        jazz       0.93      0.93      0.93        15
+       metal       1.00      0.86      0.92        14
+         pop       0.86      0.86      0.86        14
+      reggae       1.00      0.93      0.97        15
+        rock       0.76      0.87      0.81        15
+
+    accuracy                           0.91       148
+   macro avg       0.91      0.90      0.91       148
+weighted avg       0.91      0.91      0.91       148
+
+--- Augmented_Stacking (meta-learner fit on validation set) ---
+              precision    recall  f1-score   support
+
+       blues       1.00      1.00      1.00        15
+   classical       0.88      1.00      0.94        15
+     country       1.00      0.87      0.93        15
+       disco       0.87      0.87      0.87        15
+      hiphop       0.83      1.00      0.91        15
+        jazz       0.93      0.93      0.93        15
+       metal       1.00      0.86      0.92        14
+         pop       0.92      0.86      0.89        14
+      reggae       0.93      0.93      0.93        15
+        rock       0.87      0.87      0.87        15
+
+    accuracy                           0.92       148
+   macro avg       0.92      0.92      0.92       148
+weighted avg       0.92      0.92      0.92       148
+
+--- Prob_Averaging (XGB3s + CNN + CRNN) ---
+              precision    recall  f1-score   support
+
+       blues       1.00      0.87      0.93        15
+   classical       0.75      1.00      0.86        15
+     country       1.00      0.87      0.93        15
+       disco       0.80      0.80      0.80        15
+      hiphop       0.94      1.00      0.97        15
+        jazz       0.93      0.87      0.90        15
+       metal       1.00      0.93      0.96        14
+         pop       0.86      0.86      0.86        14
+      reggae       1.00      0.93      0.97        15
+        rock       0.81      0.87      0.84        15
+
+    accuracy                           0.90       148
+   macro avg       0.91      0.90      0.90       148
+weighted avg       0.91      0.90      0.90       148
+
+--- Base_Stacking_OOF (3-fold OOF on 688 train tracks) ---
+              precision    recall  f1-score   support
+
+       blues       1.00      1.00      1.00        15
+   classical       0.88      1.00      0.94        15
+     country       0.88      0.93      0.90        15
+       disco       0.92      0.73      0.81        15
+      hiphop       0.88      1.00      0.94        15
+        jazz       0.93      0.93      0.93        15
+       metal       1.00      0.86      0.92        14
+         pop       0.86      0.86      0.86        14
+      reggae       0.93      0.93      0.93        15
+        rock       0.87      0.87      0.87        15
+
+    accuracy                           0.91       148
+   macro avg       0.91      0.91      0.91       148
+weighted avg       0.91      0.91      0.91       148
+
+--- Augmented_Stacking_OOF (3-fold OOF on 688 train tracks) ---
+              precision    recall  f1-score   support
+
+       blues       1.00      0.93      0.97        15
+   classical       0.88      1.00      0.94        15
+     country       0.93      0.93      0.93        15
+       disco       0.91      0.67      0.77        15
+      hiphop       0.88      1.00      0.94        15
+        jazz       0.93      0.93      0.93        15
+       metal       1.00      0.93      0.96        14
+         pop       0.93      0.93      0.93        14
+      reggae       0.93      0.93      0.93        15
+        rock       0.82      0.93      0.88        15
+
+    accuracy                           0.92       148
+   macro avg       0.92      0.92      0.92       148
+weighted avg       0.92      0.92      0.92       148

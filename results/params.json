@@ -1,0 +1,14 @@
+{
+  "AcousticRatioMLP": {
+    "total_params": 59338,
+    "trainable_params": 59338
+  },
+  "CNNModel": {
+    "total_params": 308938,
+    "trainable_params": 308938
+  },
+  "CRNNModel": {
+    "total_params": 1301194,
+    "trainable_params": 1301194
+  }
+}

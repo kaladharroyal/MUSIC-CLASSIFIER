@@ -1,5 +1,6 @@
 progress_code/
 
+# Large model weights, extracted arrays, audio corpora, and caches
 *.npy
 *.npz
 *.pth
@@ -12,6 +13,24 @@ progress_code/
 *.tar.gz
 *.7z
 Data/
+
+# Python & test environments
 __pycache__/
+.pytest_cache/
 .ipynb_checkpoints/
 venv/
+build/
+dist/
+*.egg-info/
+
+# Stray notebook / LaTeX compilation clutter
+output.png
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
