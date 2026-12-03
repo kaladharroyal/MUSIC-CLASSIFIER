@@ -5,9 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "music-classifier"
 version = "1.0.0"
-description = "Interpretable Music Auto-Tagging & Genre Classification with Perceptual Audio Descriptors and ROAR Faithfulness Evaluation"
+description = "Track-Level Ensembling of Spectro-Temporal and Tabular Classifiers for GTZAN Music Genre Recognition with ROAR Attribution Analysis"
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
     { name = "Kaladhar Royal" }
@@ -15,10 +15,12 @@ authors = [
 keywords = [
     "music-classification",
     "genre-classification",
+    "gtzan",
     "audio-processing",
-    "xai",
+    "ensemble-learning",
     "explainable-ai",
     "shap",
+    "roar",
     "deep-learning",
     "pytorch"
 ]

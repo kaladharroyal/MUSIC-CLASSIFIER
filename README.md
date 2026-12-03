@@ -67,10 +67,16 @@ music classification/
 │   ├── fig_*.pdf                      # Single-column vector PDF figures (Fig. 1-3)
 │   ├── FIGURES.md / REPRODUCE.md      # Figure index and exact reproduction log
 │   └── seed_{42,43,44}/               # Per-seed metrics, CSV logs, confusion matrices (binaries gitignored)
-├── src/                               # Legacy exploration & ROAR SHAP helper (patch_shap_for_xgboost)
-├── tests/                             # Unit tests
-├── docs/                              # Reference PDF (Lyberatos et al., IEEE Access 2025) & legacy docs
-├── music_classification_fixed.ipynb   # Legacy exploration notebook (superseded by run_all.py)
+├── docs/                              # Reference IEEE Access 2025 PDF (Lyberatos et al.)
+├── src/                               # Legacy ROAR SHAP patcher & feature helper utilities
+├── tests/                             # Unit & pipeline artifact integrity tests
+├── legacy/                            # Archived pre-audit notebook, draft, and early figures
+│   ├── figures/                       # Legacy Jamendo, MagnaTagATune & 999-track figures
+│   ├── music_classification_fixed.ipynb
+│   ├── PROJECT_PROGRESS_AND_MILESTONES.md
+│   ├── manuscript_draft.md
+│   └── append_to_notebook.py
+├── pyproject.toml                     # Project packaging metadata
 └── requirements.txt                   # Python dependencies
 ```
 

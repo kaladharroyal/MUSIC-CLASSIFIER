@@ -1,6 +1,6 @@
 # Reproduction Log
 
-- **Current Git commit hash:** `c787487d7e9ea7582c2c2e88ca76754116e4309b`
+- **Current Git commit hash:** `43ced2c6df8cb442aec2c382329b03cd3f3912ab`
 - **Working tree clean:** `false`
 - **Phase 3 run timestamp (UTC):** `2026-12-02T18:26:18.060584+00:00`
 - **Scope:** `GTZAN single-label 10-genre classification only (Jamendo, MTAT, MidLevelVGGish excluded)`
