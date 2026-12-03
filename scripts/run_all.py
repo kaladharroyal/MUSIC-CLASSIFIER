@@ -14,9 +14,9 @@ Implements all user-authorized fixes:
 6. Strict determinism seeds (random, numpy, torch, cuda, cudnn, DataLoader, sklearn, xgb).
 
 Usage:
-    python run_all.py --stage all      # Full pipeline (tabular + deep + stacking)
-    python run_all.py --stage tabular  # Cleaning, split, hardware/config/params, tabular + ROAR
-    python run_all.py --stage deep     # Spectrograms, CNN, CRNN, stacking, summary, McNemar
+    python scripts/run_all.py --stage all      # Full pipeline (tabular + deep + stacking)
+    python scripts/run_all.py --stage tabular  # Cleaning, split, hardware/config/params, tabular + ROAR
+    python scripts/run_all.py --stage deep     # Spectrograms, CNN, CRNN, stacking, summary, McNemar
 """
 
 import argparse
@@ -69,10 +69,11 @@ import xgboost as xgb
 
 SEEDS = [42, 43, 44]
 SPLIT_SEED = 42
-RESULTS_DIR = Path("results")
-AUDIO_DIR = Path("Data/audio/genres_original")
-CSV_30S_PATH = Path("Data/csv/features_30_sec.csv")
-CSV_3S_PATH = Path("Data/csv/features_3_sec.csv")
+REPO_ROOT = Path(__file__).resolve().parent.parent
+RESULTS_DIR = REPO_ROOT / "results"
+AUDIO_DIR = REPO_ROOT / "Data" / "audio" / "genres_original"
+CSV_30S_PATH = REPO_ROOT / "Data" / "csv" / "features_30_sec.csv"
+CSV_3S_PATH = REPO_ROOT / "Data" / "csv" / "features_3_sec.csv"
 
 HAND_CRAFTED_RATIO_NAMES = [
     "ratio_centroid_bandwidth",
@@ -635,7 +636,7 @@ def run_roar_tabular(X_train, y_train, X_test, y_test, feature_names, seed: int,
     base_test_acc = float(accuracy_score(y_test, base_model.predict(X_test)))
 
     # Patch SHAP for XGBoost >=2.0/3.0 vector base_score
-    sys.path.insert(0, str(Path("src").resolve()))
+    sys.path.insert(0, str((REPO_ROOT / "src").resolve()))
     from faithfulness_eval import extract_mean_shap_importance, patch_shap_for_xgboost
 
     patch_shap_for_xgboost()

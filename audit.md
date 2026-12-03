@@ -18,7 +18,7 @@ Generated figures & logs: [results/fig_confusion_matrix_base_stacking.pdf](resul
 | ROAR scoped strictly to tabular `XGBoost-30s` and `0%` gap called `"consistent with column-order sensitivity"` | **YES** | Lines 69, 167, 243, 264, 295 |
 | No ranking among `LR / RF / XGBoost-30s` or `CNN / CRNN` | **YES** | Reported neutrally without ranking or untested significance claims (Lines 203, 262) |
 | Related Work & Introduction structured only with `[CITATION NEEDED]` | **YES** | Lines 82--121; zero unverified references cited |
-| `Prob_Averaging` & `3-fold OOF` stacking computed across all 3 seeds without val/test OOF leakage | **YES** | [results/summary.json](results/summary.json), [results/mcnemar_holm.json](results/mcnemar_holm.json), [run_all.py](run_all.py#L1335-L1635) |
+| `Prob_Averaging` & `3-fold OOF` stacking computed across all 3 seeds without val/test OOF leakage | **YES** | [results/summary.json](results/summary.json), [results/mcnemar_holm.json](results/mcnemar_holm.json), [run_all.py](scripts/run_all.py#L1335-L1635) |
 | Remaining methodological limitations disclosed transparently | **YES** | Lines 271--283 (6 scoped items) |
 
 ---
@@ -38,8 +38,8 @@ Generated figures & logs: [results/fig_confusion_matrix_base_stacking.pdf](resul
 | `\specSegSec`, `\segsPerTrack`, `\specSampleRate`, `\specNmels`, `\specNfft`, `\specHopLength` | `3`, `10`, `22,050`, `128`, `2048`, `512` | [results/config.json](results/config.json), [results/split.json](results/split.json) | **YES** |
 | `\augPitchNeg`, `\augPitchPos`, `\augStretchLow`, `\augStretchHigh`, `\specFreqMaskMax`, `\specTimeMaskMax` | `-2`, `2`, `0.9`, `1.1`, `15`, `15` | [results/config.json](results/config.json) (`augmentation_train_only`) | **YES** |
 | `\paramsMLP`, `\paramsCNN`, `\paramsCRNN` | `59,338`, `308,938`, `1,301,194` | [results/params.json](results/params.json) | **YES** |
-| `\stackBaseInputs`, `\stackAugInputs`, `\oofFolds`, `\oofInnerValPct` | `30`, `37`, `3`, `15` | [results/config.json](results/config.json); [run_all.py](run_all.py#L1471-L1480) | **YES** |
-| `\xgbThirtyTrees`, `\xgbThirtyDepth`, `\xgbThirtyLR`, `\xgbThreeSearchIter`, `\xgbThreeSearchCV`, `\xgbThreeEarlyStop` | `100`, `4`, `0.05`, `10`, `3`, `20` | [results/config.json](results/config.json); [run_all.py](run_all.py#L884-L898) | **YES** |
+| `\stackBaseInputs`, `\stackAugInputs`, `\oofFolds`, `\oofInnerValPct` | `30`, `37`, `3`, `15` | [results/config.json](results/config.json); [run_all.py](scripts/run_all.py#L1471-L1480) | **YES** |
+| `\xgbThirtyTrees`, `\xgbThirtyDepth`, `\xgbThirtyLR`, `\xgbThreeSearchIter`, `\xgbThreeSearchCV`, `\xgbThreeEarlyStop` | `100`, `4`, `0.05`, `10`, `3`, `20` | [results/config.json](results/config.json); [run_all.py](scripts/run_all.py#L884-L898) | **YES** |
 | `\maxEpochsDeep`, `\earlyStopPatienceDeep`, `\hwCpuCores`, `\hwRamGB`, `\hwVramGB`, `\hwCudaVer` | `50`, `15`; `12`, `23.35`, `4.0`, `11.8` | [results/config.json](results/config.json), [results/hardware.json](results/hardware.json) | **YES** |
 | `\numBootstrapResamples`, `\ciLevel`, `\numHolmComparisons`, `\alphaSig`, `\numModels` | `2000`, `95`, `6`, `0.05`, `13` | [results/mcnemar_or_bootstrap.json](results/mcnemar_or_bootstrap.json), [results/mcnemar_holm.json](results/mcnemar_holm.json), [results/summary.json](results/summary.json) | **YES** |
 | `\accBaseStackOOFMean`, `\accBaseStackOOFStd`, `\fOneBaseStackOOFMean`, `\ciBaseStackOOFLow`, `\ciBaseStackOOFHigh` | `91.67`, `0.78`, `91.56`, `87.61`, `95.50` | [results/summary.json](results/summary.json), [results/mcnemar_or_bootstrap.json](results/mcnemar_or_bootstrap.json) | **YES** |
@@ -63,7 +63,7 @@ Generated figures & logs: [results/fig_confusion_matrix_base_stacking.pdf](resul
 | Draft Location | Statement / Claim | Direct Source | Verified |
 | :--- | :--- | :--- | :--- |
 | L130--132 | `jazz.00054.wav` missing from audio folder; `13` within-genre & `2` cross-genre MD5 duplicates removed (`984` tracks); unified `70/15/15` split (`seed=42`) with `0` track/MD5 overlap. | [results/dataset_cleaning.json](results/dataset_cleaning.json), [results/split.json](results/split.json) | **YES** |
-| L156--163 | `Prob. Averaging` uses 0 fitted meta-parameters; `Base/Augmented Stacking (OOF)` trained strictly on `3`-fold OOF predictions over the `688` training tracks (inner `15%` holdouts for fold early stopping; 0 val/test exposure); validation-fit stacking shown separately for protocol comparison. | [run_all.py](run_all.py#L1335-L1635), [results/config.json](results/config.json) | **YES** |
+| L156--163 | `Prob. Averaging` uses 0 fitted meta-parameters; `Base/Augmented Stacking (OOF)` trained strictly on `3`-fold OOF predictions over the `688` training tracks (inner `15%` holdouts for fold early stopping; 0 val/test exposure); validation-fit stacking shown separately for protocol comparison. | [run_all.py](scripts/run_all.py#L1335-L1635), [results/config.json](results/config.json) | **YES** |
 | L65, L209--211, L291 | `Base Stacking (OOF)` significantly outperforms `XGBoost-3s` in all `3` seeds (`p_Holm <= 0.0074`), `CRNN` in `2` of `3` seeds (`p_Holm = 0.0026, 0.0518, 0.0031`; raw `p < 0.05` in all `3`), and `CNN` in `1` of `3` seeds (`p_Holm = 0.0360` in seed `43`). Validation-fit `Base Stacking` beats `CRNN` & `XGBoost-3s` in all `3` seeds and `CNN` in `1` of `3` seeds. | [results/mcnemar_holm.json](results/mcnemar_holm.json) | **YES** |
 | L67, L211, L258--260, L291--293 | Neither OOF nor validation-fit stacking significantly differs from unweighted `Prob. Averaging` (`p_Holm = 1.0000` in all seeds), and appending the `7` acoustic ratio features provides no significant gain (`p_Holm = 1.0000` for OOF). | [results/mcnemar_holm.json](results/mcnemar_holm.json) | **YES** |
 | L69, L243, L264, L295 | `0%` ROAR gap (`65.54%` vs `66.89%` vs `67.84%`) is consistent with column-order tie-breaking sensitivity in XGBoost `hist` tree construction (`std = 0.00%` across `5` `random_state`s when column order is fixed). | [results/roar_noise_floor.json](results/roar_noise_floor.json) | **YES** |
@@ -82,6 +82,6 @@ Generated figures & logs: [results/fig_confusion_matrix_base_stacking.pdf](resul
 2. **Replace placeholder author block:**
    - Lines 40--52 in [ieee_conference_paper_latex.txt](ieee_conference_paper_latex.txt) contain template `1st Author Name` / `Department Name` placeholders.
 3. **Commit working tree if a clean reproduction commit is desired:**
-   - [results/REPRODUCE.md](results/REPRODUCE.md) accurately reports `Working tree clean: false` at commit `c787487d7e9ea7582c2c2e88ca76754116e4309b`. Commit scripts, `results/`, [ieee_conference_paper_latex.txt](ieee_conference_paper_latex.txt), and [audit.md](audit.md) and re-run `make_tables.py` if you want `Working tree clean: true`.
+   - [results/REPRODUCE.md](results/REPRODUCE.md) accurately reports `Working tree clean: false` at commit `c787487d7e9ea7582c2c2e88ca76754116e4309b`. Commit scripts, `results/`, [ieee_conference_paper_latex.txt](ieee_conference_paper_latex.txt), and [audit.md](audit.md) and re-run `scripts/make_tables.py` if you want `Working tree clean: true`.
 4. **Overleaf compile check:**
    - Upload [ieee_conference_paper_latex.txt](ieee_conference_paper_latex.txt) (as `main.tex`) alongside `results/` to Overleaf and compile with `pdflatex` to verify `table*` placement in two-column `IEEEtran`.

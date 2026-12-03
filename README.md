@@ -49,9 +49,10 @@ Reproducible benchmarking and IEEE conference paper pipeline for single-label **
 
 ```text
 music classification/
-├── run_all.py                         # Unified reproducible pipeline (--stage tabular / deep / oof)
-├── run_pre_phase4_checks.py           # ROAR 0% noise-floor, 5-perm random baseline & Holm McNemar (m=6)
-├── make_tables.py                     # Generates numbers.tex, 5 IEEEtran tables, 3 vector PDFs, REPRODUCE.md
+├── scripts/
+│   ├── run_all.py                     # Unified reproducible pipeline (--stage tabular / deep / oof)
+│   ├── run_pre_phase4_checks.py       # ROAR 0% noise-floor, 5-perm random baseline & Holm McNemar (m=6)
+│   └── make_tables.py                 # Generates numbers.tex, 5 IEEEtran tables, 3 vector PDFs, REPRODUCE.md
 ├── ieee_conference_paper_latex.txt    # IEEEtran LaTeX manuscript draft (macros & tables from results/)
 ├── audit.md                           # Line-by-line pre-submission data, claim, and source audit
 ├── results/                           # Verified outputs, figures, LaTeX tables, and logs
@@ -96,19 +97,19 @@ pip install -r requirements.txt
 
 ```powershell
 # 1. Stage 1: Cleaning, split, tabular baselines, MLP, XGBoost 3s, ROAR (seeds 42, 43, 44)
-.\venv\Scripts\python.exe run_all.py --stage tabular
+.\venv\Scripts\python.exe scripts/run_all.py --stage tabular
 
 # 2. Stage 2 + OOF (Seed 42): Log-mel spectrograms, full CNN/CRNN, Prob_Averaging, 3-fold OOF stacking
-.\venv\Scripts\python.exe run_all.py --stage oof --seeds 42
+.\venv\Scripts\python.exe scripts/run_all.py --stage oof --seeds 42
 
 # 3. Stage 2 + OOF (Seeds 43, 44): Remaining deep, Prob_Averaging, and 3-fold OOF runs
-.\venv\Scripts\python.exe run_all.py --stage oof --seeds 43 44
+.\venv\Scripts\python.exe scripts/run_all.py --stage oof --seeds 43 44
 
 # 4. Verification checks: ROAR 0% noise floor, 5-perm/seed random baseline, Holm McNemar (m=6)
-.\venv\Scripts\python.exe run_pre_phase4_checks.py
+.\venv\Scripts\python.exe scripts/run_pre_phase4_checks.py
 
 # 5. Generate LaTeX macros, booktabs tables, single-column vector PDF figures, and REPRODUCE.md
-.\venv\Scripts\python.exe make_tables.py
+.\venv\Scripts\python.exe scripts/make_tables.py
 ```
 
 ---

@@ -1,10 +1,12 @@
 import json
+import py_compile
 import re
 import unittest
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 RESULTS_DIR = REPO_ROOT / "results"
+SCRIPTS_DIR = REPO_ROOT / "scripts"
 PAPER_PATH = REPO_ROOT / "ieee_conference_paper_latex.txt"
 
 EXPECTED_MODELS = {
@@ -82,6 +84,12 @@ class TestAuditedPipelineArtifacts(unittest.TestCase):
         )
         missing = sorted(used_number_macros - defined_macros)
         self.assertEqual(missing, [], f"Undefined numeric macros in manuscript: {missing}")
+
+    def test_scripts_exist_and_compile(self):
+        for name in ("run_all.py", "run_pre_phase4_checks.py", "make_tables.py"):
+            script_path = SCRIPTS_DIR / name
+            self.assertTrue(script_path.is_file(), f"Missing organized script: {script_path}")
+            py_compile.compile(str(script_path), doraise=True)
 
 
 if __name__ == "__main__":

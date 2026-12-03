@@ -8,8 +8,9 @@ from sklearn.preprocessing import LabelEncoder, StandardScaler
 from sklearn.metrics import accuracy_score
 import sys
 
-RESULTS_DIR = Path("results")
-CSV_30S_PATH = Path("Data/csv/features_30_sec.csv")
+REPO_ROOT = Path(__file__).resolve().parent.parent
+RESULTS_DIR = REPO_ROOT / "results"
+CSV_30S_PATH = REPO_ROOT / "Data" / "csv" / "features_30_sec.csv"
 SPLIT_PATH = RESULTS_DIR / "split.json"
 SEEDS = [42, 43, 44]
 NOISE_FLOOR_SEEDS = [42, 43, 44, 45, 46]
@@ -73,7 +74,7 @@ def run_check_1_roar_noise_floor():
     orig_vals = list(original_order_runs.values())
 
     # 1b. Diagnostic: also test the same 5 random_states at 0% deletion on SHAP-ranked feature order (seed 42 train SHAP)
-    sys.path.insert(0, str(Path("src").resolve()))
+    sys.path.insert(0, str((REPO_ROOT / "src").resolve()))
     from faithfulness_eval import extract_mean_shap_importance, patch_shap_for_xgboost
     patch_shap_for_xgboost()
 
