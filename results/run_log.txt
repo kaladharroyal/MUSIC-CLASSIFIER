@@ -1,0 +1,21 @@
+=== GTZAN Phase 3 Pipeline Started (stage=tabular) ===
+
+==================== TABULAR STAGE: SEED 42 ====================
+  [Seed 42] Running ROAR on XGBoost_30s...
+  [Seed 42] Running XGBoost_3s RandomizedSearchCV...
+  [Seed 42] XGBoost_3s best params: {'subsample': 1.0, 'n_estimators': 300, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 1.0}
+Seed 42 Tabular Complete (433.7s): Majority_Baseline=10.14% | Logistic_Regression=69.59% | Random_Forest=68.24% | XGBoost_30s=66.89% | XGBoost_3s=80.41% | AcousticRatio_MLP=77.70%
+
+==================== TABULAR STAGE: SEED 43 ====================
+  [Seed 43] Running ROAR on XGBoost_30s...
+  [Seed 43] Running XGBoost_3s RandomizedSearchCV...
+  [Seed 43] XGBoost_3s best params: {'subsample': 0.8, 'n_estimators': 300, 'max_depth': 4, 'learning_rate': 0.05, 'colsample_bytree': 0.7}
+Seed 43 Tabular Complete (395.5s): Majority_Baseline=10.14% | Logistic_Regression=69.59% | Random_Forest=67.57% | XGBoost_30s=66.89% | XGBoost_3s=81.08% | AcousticRatio_MLP=71.62%
+
+==================== TABULAR STAGE: SEED 44 ====================
+  [Seed 44] Running ROAR on XGBoost_30s...
+  [Seed 44] Running XGBoost_3s RandomizedSearchCV...
+  [Seed 44] XGBoost_3s best params: {'subsample': 0.8, 'n_estimators': 300, 'max_depth': 4, 'learning_rate': 0.1, 'colsample_bytree': 1.0}
+Seed 44 Tabular Complete (376.5s): Majority_Baseline=10.14% | Logistic_Regression=69.59% | Random_Forest=70.95% | XGBoost_30s=66.89% | XGBoost_3s=81.08% | AcousticRatio_MLP=75.68%
+
+=== Pipeline Stage 'tabular' Finished Successfully ===

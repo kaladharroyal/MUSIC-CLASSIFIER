@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering
+\caption{Model Configurations, Parameter Counts, and Tuning / Early-Stopping Protocols}
+\label{tab:hyperparams}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}} >{\raggedright\arraybackslash}p{0.16\textwidth} >{\raggedright\arraybackslash}p{0.19\textwidth} >{\raggedright\arraybackslash}p{0.35\textwidth} >{\raggedright\arraybackslash}p{0.24\textwidth} @{}}
+\toprule
+Model & Input Representation & Key Hyperparameters & Tuning / Selection \\
+\midrule
+Majority Baseline & Class priors & \texttt{most\_frequent} & Fixed \\
+Logistic Regression & 57f 30s CSV (\texttt{MinMaxScaler}) & \texttt{max\_iter=1000} & Fixed \\
+Random Forest & 57f 30s CSV (\texttt{MinMaxScaler}) & \texttt{n\_estimators=100} & Fixed \\
+XGBoost 30s & 57f 30s CSV (\texttt{StandardScaler}) & \texttt{n\_est=100}, \texttt{max\_depth=4}, \texttt{lr=0.05}, \texttt{tree\_method=hist} & Fixed (also ROAR scope) \\
+XGBoost 3s & 57f 3s CSV (\texttt{MinMaxScaler}) & Grid: \texttt{n\_est}$\in$\{100,200,300\}, \texttt{depth}$\in$\{4,5,6\}, \texttt{lr}$\in$\{0.03,0.05,0.1\}, \texttt{sub}$\in$\{0.8,1.0\}, \texttt{col}$\in$\{0.7,1.0\}; best: \texttt{n\_est}$\in$\{300\}, \texttt{depth}$\in$\{4\}, \texttt{lr}$\in$\{0.05,0.1\}, \texttt{sub}$\in$\{0.8,1.0\}, \texttt{col}$\in$\{0.7,1.0\} & Tuned: 10-iter 3-fold CV (\texttt{f1\_macro}) + val early stop (20 rounds) \\
+Acoustic-Ratio MLP & 64f (57f + 7 ratio, \texttt{StandardScaler}) & 59,338 params; Adam \texttt{lr=0.001}, \texttt{wd=0.001}, bs=32 & Val loss \texttt{ReduceLROnPlateau} + early stop (p=15, max 50 ep) \\
+CNN & $128\times 130$ log-mel 3s & 308,938 params; Adam \texttt{lr=0.0003}, \texttt{wd=0.0001}, bs=128, ls=0.1 & Val acc \texttt{ReduceLROnPlateau} + early stop (p=15, max 50 ep) \\
+CRNN + Attn & $128\times 130$ log-mel 3s & 1,301,194 params; Adam \texttt{lr=0.0003}, \texttt{wd=0.0001}, bs=128, ls=0.1 & Val acc \texttt{ReduceLROnPlateau} + early stop (p=15, max 50 ep) \\
+Base Stacking (val-fit) & 30f (3$\times$10 base track probs) & \texttt{LogisticRegression(C=1.0)} & Fit on validation set (not OOF) \\
+Augmented Stacking (val-fit) & 37f (30 probs + 7 ratios) & \texttt{StandardScaler} + \texttt{LogisticRegression(C=0.5)} & Fit on validation set (not OOF) \\
+Prob.\ Averaging & 30f (3$\times$10 base track probs) & Unweighted arithmetic mean & None (0 fitted meta-params) \\
+Base Stacking (3-fold OOF) & 30f (3$\times$10 base track probs) & \texttt{LogisticRegression(C=1.0)} & Fit on 3-fold OOF train probs (15\% inner-val stop) \\
+Augmented Stacking (3-fold OOF) & 37f (30 probs + 7 ratios) & \texttt{StandardScaler} + \texttt{LogisticRegression(C=0.5)} & Fit on 3-fold OOF train probs + train ratios \\
+\bottomrule
+\end{tabular*}
+\end{table*}

@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{Per-Class Precision, Recall, and F1 (\%) Averaged Across Seeds 42, 43, and 44}
+\label{tab:per_class}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lr c c c @{\hspace{0.8em}} c c c@{}}
+\toprule
+& & \multicolumn{3}{c}{Base Stacking (3-Fold OOF)} & \multicolumn{3}{c}{CNN} \\
+\cmidrule(lr){3-5} \cmidrule(lr){6-8}
+Genre & $n$ & P & R & F1 & P & R & F1 \\
+\midrule
+blues & 15 & 100.0 & 100.0 & 100.0 & 100.0 & 84.4 & 91.5 \\
+classical & 15 & 88.2 & 100.0 & 93.8 & 67.6 & 100.0 & 80.5 \\
+country & 15 & 93.5 & 88.9 & 90.9 & 100.0 & 68.9 & 81.3 \\
+disco & 15 & 91.9 & 75.6 & 82.9 & 89.0 & 88.9 & 88.9 \\
+hiphop & 15 & 88.2 & 100.0 & 93.8 & 90.1 & 100.0 & 94.8 \\
+jazz & 15 & 93.3 & 93.3 & 93.3 & 82.7 & 75.6 & 78.9 \\
+metal & 14 & 100.0 & 85.7 & 92.3 & 97.6 & 90.5 & 93.8 \\
+pop & 14 & 90.1 & 85.7 & 87.8 & 86.7 & 83.3 & 83.8 \\
+reggae & 15 & 93.5 & 95.6 & 94.5 & 94.8 & 80.0 & 86.7 \\
+rock & 15 & 82.3 & 91.1 & 86.3 & 71.1 & 84.4 & 76.8 \\
+\midrule
+\textbf{Macro Average} & 148 & \textbf{92.1} & \textbf{91.6} & \textbf{91.6} & \textbf{88.0} & \textbf{85.6} & \textbf{85.7} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

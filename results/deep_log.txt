@@ -1,0 +1,350 @@
+=== GTZAN Phase 3 Pipeline Started (stage=deep, seeds=[42]) ===
+
+Extracting fresh log-mel spectrograms for 984 cleaned tracks...
+  Spectrogram progress: 200/984 (22.2s)
+  Spectrogram progress: 400/984 (40.0s)
+  Spectrogram progress: 600/984 (58.2s)
+  Spectrogram progress: 800/984 (76.2s)
+  Spectrogram progress: 984/984 (93.2s)
+
+==================== DEEP & STACKING STAGE: SEED 42 ====================
+  Verified augmentation source: 688 training tracks only (0 val/test tracks).
+  Generating fresh training audio augmentations (seed=42, tracks=688)...
+    Augmenting track 200/688 (169.6s)
+    Augmenting track 400/688 (345.9s)
+    Augmenting track 600/688 (525.9s)
+    Augmenting track 688/688 (604.7s)
+  Seed 42 training segments: 6880 orig + 13395 aug = 20275
+  [CNN seed=42] Ep 01/50 (25.9s) | loss=1.8952 acc=0.3567 val_loss=2.1308 val_acc=0.3520 lr=0.000300
+  [CNN seed=42] Ep 02/50 (24.6s) | loss=1.5671 acc=0.5223 val_loss=1.7373 val_acc=0.4264 lr=0.000300
+  [CNN seed=42] Ep 03/50 (24.7s) | loss=1.3815 acc=0.6195 val_loss=1.4614 val_acc=0.5547 lr=0.000300
+  [CNN seed=42] Ep 04/50 (24.7s) | loss=1.2830 acc=0.6649 val_loss=1.4871 val_acc=0.5845 lr=0.000300
+  [CNN seed=42] Ep 05/50 (24.7s) | loss=1.2163 acc=0.6975 val_loss=1.4294 val_acc=0.5959 lr=0.000300
+  [CNN seed=42] Ep 06/50 (24.9s) | loss=1.1665 acc=0.7200 val_loss=1.3525 val_acc=0.6318 lr=0.000300
+  [CNN seed=42] Ep 07/50 (24.8s) | loss=1.1212 acc=0.7409 val_loss=1.1008 val_acc=0.7480 lr=0.000300
+  [CNN seed=42] Ep 08/50 (24.9s) | loss=1.0913 acc=0.7555 val_loss=1.1280 val_acc=0.7480 lr=0.000300
+  [CNN seed=42] Ep 09/50 (24.9s) | loss=1.0664 acc=0.7683 val_loss=1.2010 val_acc=0.6980 lr=0.000300
+  [CNN seed=42] Ep 10/50 (24.9s) | loss=1.0282 acc=0.7849 val_loss=1.1434 val_acc=0.7216 lr=0.000300
+  [CNN seed=42] Ep 11/50 (24.9s) | loss=1.0220 acc=0.7879 val_loss=1.1519 val_acc=0.7250 lr=0.000300
+  [CNN seed=42] Ep 12/50 (25.0s) | loss=0.9949 acc=0.8046 val_loss=1.1108 val_acc=0.7507 lr=0.000300
+  [CNN seed=42] Ep 13/50 (25.2s) | loss=0.9762 acc=0.8078 val_loss=1.1651 val_acc=0.7128 lr=0.000300
+  [CNN seed=42] Ep 14/50 (25.1s) | loss=0.9593 acc=0.8180 val_loss=1.0589 val_acc=0.7696 lr=0.000300
+  [CNN seed=42] Ep 15/50 (24.9s) | loss=0.9492 acc=0.8246 val_loss=1.0930 val_acc=0.7554 lr=0.000300
+  [CNN seed=42] Ep 16/50 (25.0s) | loss=0.9369 acc=0.8279 val_loss=1.1009 val_acc=0.7527 lr=0.000300
+  [CNN seed=42] Ep 17/50 (24.9s) | loss=0.9198 acc=0.8357 val_loss=1.0218 val_acc=0.7953 lr=0.000300
+  [CNN seed=42] Ep 18/50 (25.0s) | loss=0.9115 acc=0.8428 val_loss=1.1169 val_acc=0.7486 lr=0.000300
+  [CNN seed=42] Ep 19/50 (25.0s) | loss=0.8928 acc=0.8500 val_loss=1.0852 val_acc=0.7527 lr=0.000300
+  [CNN seed=42] Ep 20/50 (25.0s) | loss=0.8815 acc=0.8574 val_loss=1.1461 val_acc=0.7426 lr=0.000300
+  [CNN seed=42] Ep 21/50 (24.9s) | loss=0.8733 acc=0.8578 val_loss=1.0138 val_acc=0.8014 lr=0.000300
+  [CNN seed=42] Ep 22/50 (25.0s) | loss=0.8755 acc=0.8527 val_loss=0.9706 val_acc=0.7993 lr=0.000300
+  [CNN seed=42] Ep 23/50 (24.9s) | loss=0.8544 acc=0.8662 val_loss=1.0082 val_acc=0.7912 lr=0.000300
+  [CNN seed=42] Ep 24/50 (25.0s) | loss=0.8440 acc=0.8714 val_loss=1.0384 val_acc=0.7757 lr=0.000300
+  [CNN seed=42] Ep 25/50 (25.0s) | loss=0.8447 acc=0.8708 val_loss=1.0478 val_acc=0.7845 lr=0.000300
+  [CNN seed=42] Ep 26/50 (25.1s) | loss=0.8287 acc=0.8794 val_loss=1.0746 val_acc=0.7736 lr=0.000300
+  [CNN seed=42] Ep 27/50 (24.9s) | loss=0.8117 acc=0.8887 val_loss=0.9962 val_acc=0.7959 lr=0.000150
+  [CNN seed=42] Ep 28/50 (24.9s) | loss=0.8025 acc=0.8912 val_loss=1.0005 val_acc=0.7919 lr=0.000150
+  [CNN seed=42] Ep 29/50 (24.9s) | loss=0.8031 acc=0.8914 val_loss=0.9802 val_acc=0.8061 lr=0.000150
+  [CNN seed=42] Ep 30/50 (24.9s) | loss=0.7988 acc=0.8945 val_loss=1.0589 val_acc=0.7703 lr=0.000150
+  [CNN seed=42] Ep 31/50 (24.9s) | loss=0.7946 acc=0.8930 val_loss=0.9997 val_acc=0.8027 lr=0.000150
+  [CNN seed=42] Ep 32/50 (24.9s) | loss=0.7884 acc=0.8976 val_loss=1.0233 val_acc=0.7939 lr=0.000150
+  [CNN seed=42] Ep 33/50 (24.9s) | loss=0.7850 acc=0.8981 val_loss=0.9853 val_acc=0.8061 lr=0.000150
+  [CNN seed=42] Ep 34/50 (25.0s) | loss=0.7815 acc=0.9007 val_loss=1.0550 val_acc=0.7797 lr=0.000150
+  [CNN seed=42] Ep 35/50 (24.9s) | loss=0.7695 acc=0.9065 val_loss=0.9865 val_acc=0.8027 lr=0.000075
+  [CNN seed=42] Ep 36/50 (24.9s) | loss=0.7666 acc=0.9079 val_loss=0.9694 val_acc=0.8142 lr=0.000075
+  [CNN seed=42] Ep 37/50 (24.9s) | loss=0.7683 acc=0.9090 val_loss=0.9577 val_acc=0.8108 lr=0.000075
+  [CNN seed=42] Ep 38/50 (24.9s) | loss=0.7635 acc=0.9077 val_loss=0.9662 val_acc=0.8155 lr=0.000075
+  [CNN seed=42] Ep 39/50 (25.0s) | loss=0.7621 acc=0.9097 val_loss=1.0057 val_acc=0.7973 lr=0.000075
+  [CNN seed=42] Ep 40/50 (25.0s) | loss=0.7632 acc=0.9090 val_loss=1.0054 val_acc=0.7980 lr=0.000075
+  [CNN seed=42] Ep 41/50 (24.9s) | loss=0.7595 acc=0.9115 val_loss=0.9833 val_acc=0.8182 lr=0.000075
+  [CNN seed=42] Ep 42/50 (24.9s) | loss=0.7562 acc=0.9131 val_loss=1.0001 val_acc=0.7966 lr=0.000075
+  [CNN seed=42] Ep 43/50 (24.8s) | loss=0.7618 acc=0.9101 val_loss=0.9931 val_acc=0.8101 lr=0.000075
+  [CNN seed=42] Ep 44/50 (24.9s) | loss=0.7544 acc=0.9122 val_loss=0.9923 val_acc=0.7980 lr=0.000075
+  [CNN seed=42] Ep 45/50 (25.0s) | loss=0.7520 acc=0.9140 val_loss=1.0028 val_acc=0.8054 lr=0.000075
+  [CNN seed=42] Ep 46/50 (24.9s) | loss=0.7499 acc=0.9148 val_loss=0.9510 val_acc=0.8250 lr=0.000075
+  [CNN seed=42] Ep 47/50 (24.9s) | loss=0.7500 acc=0.9158 val_loss=1.0083 val_acc=0.7986 lr=0.000075
+  [CNN seed=42] Ep 48/50 (25.0s) | loss=0.7422 acc=0.9183 val_loss=0.9881 val_acc=0.8068 lr=0.000075
+  [CNN seed=42] Ep 49/50 (24.9s) | loss=0.7447 acc=0.9185 val_loss=0.9992 val_acc=0.8054 lr=0.000075
+  [CNN seed=42] Ep 50/50 (24.9s) | loss=0.7442 acc=0.9146 val_loss=0.9764 val_acc=0.8149 lr=0.000075
+  [CRNN seed=42] Ep 01/50 (27.4s) | loss=1.6738 acc=0.4806 val_loss=1.5375 val_acc=0.5446 lr=0.000300
+  [CRNN seed=42] Ep 02/50 (27.2s) | loss=1.3066 acc=0.6529 val_loss=1.4785 val_acc=0.6074 lr=0.000300
+  [CRNN seed=42] Ep 03/50 (27.2s) | loss=1.1565 acc=0.7235 val_loss=1.4381 val_acc=0.6453 lr=0.000300
+  [CRNN seed=42] Ep 04/50 (27.3s) | loss=1.0620 acc=0.7699 val_loss=1.2815 val_acc=0.7122 lr=0.000300
+  [CRNN seed=42] Ep 05/50 (27.3s) | loss=0.9878 acc=0.8030 val_loss=1.2655 val_acc=0.7223 lr=0.000300
+  [CRNN seed=42] Ep 06/50 (27.2s) | loss=0.9277 acc=0.8331 val_loss=1.2377 val_acc=0.7223 lr=0.000300
+  [CRNN seed=42] Ep 07/50 (27.2s) | loss=0.8889 acc=0.8497 val_loss=1.2313 val_acc=0.7493 lr=0.000300
+  [CRNN seed=42] Ep 08/50 (27.3s) | loss=0.8471 acc=0.8697 val_loss=1.0990 val_acc=0.7804 lr=0.000300
+  [CRNN seed=42] Ep 09/50 (27.2s) | loss=0.8074 acc=0.8885 val_loss=1.2013 val_acc=0.7622 lr=0.000300
+  [CRNN seed=42] Ep 10/50 (27.8s) | loss=0.7828 acc=0.9014 val_loss=1.1290 val_acc=0.7804 lr=0.000300
+  [CRNN seed=42] Ep 11/50 (27.8s) | loss=0.7590 acc=0.9089 val_loss=1.0626 val_acc=0.8074 lr=0.000300
+  [CRNN seed=42] Ep 12/50 (27.2s) | loss=0.7407 acc=0.9174 val_loss=1.0694 val_acc=0.7953 lr=0.000300
+  [CRNN seed=42] Ep 13/50 (27.2s) | loss=0.7202 acc=0.9285 val_loss=1.1064 val_acc=0.7865 lr=0.000300
+  [CRNN seed=42] Ep 14/50 (27.2s) | loss=0.7031 acc=0.9324 val_loss=1.0445 val_acc=0.8149 lr=0.000300
+  [CRNN seed=42] Ep 15/50 (27.3s) | loss=0.6987 acc=0.9348 val_loss=1.0444 val_acc=0.8122 lr=0.000300
+  [CRNN seed=42] Ep 16/50 (27.4s) | loss=0.6764 acc=0.9457 val_loss=1.1140 val_acc=0.7899 lr=0.000300
+  [CRNN seed=42] Ep 17/50 (27.8s) | loss=0.6710 acc=0.9479 val_loss=1.0476 val_acc=0.8047 lr=0.000300
+  [CRNN seed=42] Ep 18/50 (27.4s) | loss=0.6587 acc=0.9531 val_loss=1.0362 val_acc=0.8027 lr=0.000300
+  [CRNN seed=42] Ep 19/50 (27.3s) | loss=0.6491 acc=0.9554 val_loss=1.0461 val_acc=0.7966 lr=0.000300
+  [CRNN seed=42] Ep 20/50 (27.7s) | loss=0.6268 acc=0.9650 val_loss=1.0290 val_acc=0.8095 lr=0.000150
+  [CRNN seed=42] Ep 21/50 (27.7s) | loss=0.6112 acc=0.9711 val_loss=1.0382 val_acc=0.8128 lr=0.000150
+  [CRNN seed=42] Ep 22/50 (27.1s) | loss=0.6092 acc=0.9731 val_loss=1.0496 val_acc=0.7986 lr=0.000150
+  [CRNN seed=42] Ep 23/50 (26.9s) | loss=0.6043 acc=0.9739 val_loss=1.0240 val_acc=0.8122 lr=0.000150
+  [CRNN seed=42] Ep 24/50 (26.9s) | loss=0.6035 acc=0.9736 val_loss=1.0221 val_acc=0.8176 lr=0.000150
+  [CRNN seed=42] Ep 25/50 (26.9s) | loss=0.5984 acc=0.9752 val_loss=1.0183 val_acc=0.8162 lr=0.000150
+  [CRNN seed=42] Ep 26/50 (26.9s) | loss=0.6028 acc=0.9740 val_loss=1.0288 val_acc=0.8095 lr=0.000150
+  [CRNN seed=42] Ep 27/50 (26.9s) | loss=0.5929 acc=0.9782 val_loss=1.0329 val_acc=0.8101 lr=0.000150
+  [CRNN seed=42] Ep 28/50 (26.9s) | loss=0.5951 acc=0.9764 val_loss=1.0273 val_acc=0.8223 lr=0.000150
+  [CRNN seed=42] Ep 29/50 (26.9s) | loss=0.5937 acc=0.9767 val_loss=1.0324 val_acc=0.8081 lr=0.000150
+  [CRNN seed=42] Ep 30/50 (26.9s) | loss=0.5880 acc=0.9790 val_loss=1.0156 val_acc=0.8216 lr=0.000150
+  [CRNN seed=42] Ep 31/50 (26.9s) | loss=0.5908 acc=0.9786 val_loss=1.0320 val_acc=0.8122 lr=0.000150
+  [CRNN seed=42] Ep 32/50 (26.9s) | loss=0.5878 acc=0.9778 val_loss=1.0116 val_acc=0.8250 lr=0.000150
+  [CRNN seed=42] Ep 33/50 (26.9s) | loss=0.5864 acc=0.9793 val_loss=1.0245 val_acc=0.8115 lr=0.000150
+  [CRNN seed=42] Ep 34/50 (26.9s) | loss=0.5796 acc=0.9829 val_loss=1.0096 val_acc=0.8216 lr=0.000150
+  [CRNN seed=42] Ep 35/50 (26.9s) | loss=0.5756 acc=0.9831 val_loss=1.0455 val_acc=0.8135 lr=0.000150
+  [CRNN seed=42] Ep 36/50 (26.8s) | loss=0.5800 acc=0.9816 val_loss=1.0496 val_acc=0.8115 lr=0.000150
+  [CRNN seed=42] Ep 37/50 (26.9s) | loss=0.5793 acc=0.9821 val_loss=1.0266 val_acc=0.8169 lr=0.000150
+  [CRNN seed=42] Ep 38/50 (26.8s) | loss=0.5698 acc=0.9860 val_loss=1.0090 val_acc=0.8264 lr=0.000075
+  [CRNN seed=42] Ep 39/50 (26.8s) | loss=0.5659 acc=0.9867 val_loss=1.0268 val_acc=0.8250 lr=0.000075
+  [CRNN seed=42] Ep 40/50 (27.0s) | loss=0.5613 acc=0.9886 val_loss=1.0343 val_acc=0.8142 lr=0.000075
+  [CRNN seed=42] Ep 41/50 (26.9s) | loss=0.5609 acc=0.9891 val_loss=1.0032 val_acc=0.8216 lr=0.000075
+  [CRNN seed=42] Ep 42/50 (29.5s) | loss=0.5630 acc=0.9881 val_loss=0.9971 val_acc=0.8311 lr=0.000075
+  [CRNN seed=42] Ep 43/50 (28.5s) | loss=0.5620 acc=0.9879 val_loss=1.0204 val_acc=0.8189 lr=0.000075
+  [CRNN seed=42] Ep 44/50 (28.1s) | loss=0.5611 acc=0.9883 val_loss=1.0316 val_acc=0.8182 lr=0.000075
+  [CRNN seed=42] Ep 45/50 (29.7s) | loss=0.5600 acc=0.9889 val_loss=1.0122 val_acc=0.8223 lr=0.000075
+  [CRNN seed=42] Ep 46/50 (27.7s) | loss=0.5587 acc=0.9891 val_loss=1.0100 val_acc=0.8196 lr=0.000075
+  [CRNN seed=42] Ep 47/50 (28.0s) | loss=0.5575 acc=0.9899 val_loss=1.0471 val_acc=0.8182 lr=0.000075
+  [CRNN seed=42] Ep 48/50 (28.3s) | loss=0.5555 acc=0.9907 val_loss=1.0245 val_acc=0.8189 lr=0.000037
+  [CRNN seed=42] Ep 49/50 (29.4s) | loss=0.5544 acc=0.9908 val_loss=1.0247 val_acc=0.8155 lr=0.000037
+  [CRNN seed=42] Ep 50/50 (29.4s) | loss=0.5530 acc=0.9917 val_loss=1.0179 val_acc=0.8243 lr=0.000037
+Seed 42 Deep & Stacking Complete (3246.0s): CNN=85.81% | CRNN=83.11% | Base_Stack=91.22% | Aug_Stack=88.51%
+
+=== Pipeline Stage 'deep' (seeds=[42]) Finished Successfully ===
+=== GTZAN Phase 3 Pipeline Started (stage=deep, seeds=[43, 44]) ===
+
+Extracting fresh log-mel spectrograms for 984 cleaned tracks...
+  Spectrogram progress: 200/984 (25.5s)
+  Spectrogram progress: 400/984 (48.1s)
+  Spectrogram progress: 600/984 (67.6s)
+  Spectrogram progress: 800/984 (87.9s)
+  Spectrogram progress: 984/984 (105.5s)
+
+==================== DEEP & STACKING STAGE: SEED 43 ====================
+  Verified augmentation source: 688 training tracks only (0 val/test tracks).
+  Generating fresh training audio augmentations (seed=43, tracks=688)...
+    Augmenting track 200/688 (184.4s)
+    Augmenting track 400/688 (383.0s)
+    Augmenting track 600/688 (585.7s)
+    Augmenting track 688/688 (675.3s)
+  Seed 43 training segments: 6880 orig + 13408 aug = 20288
+  [CNN seed=43] Ep 01/50 (25.9s) | loss=1.8673 acc=0.3690 val_loss=2.1606 val_acc=0.3203 lr=0.000300
+  [CNN seed=43] Ep 02/50 (24.7s) | loss=1.5519 acc=0.5340 val_loss=1.6985 val_acc=0.4730 lr=0.000300
+  [CNN seed=43] Ep 03/50 (24.5s) | loss=1.3860 acc=0.6139 val_loss=1.3950 val_acc=0.6176 lr=0.000300
+  [CNN seed=43] Ep 04/50 (24.6s) | loss=1.2853 acc=0.6633 val_loss=1.6299 val_acc=0.5128 lr=0.000300
+  [CNN seed=43] Ep 05/50 (24.5s) | loss=1.2165 acc=0.6960 val_loss=1.5021 val_acc=0.5824 lr=0.000300
+  [CNN seed=43] Ep 06/50 (24.6s) | loss=1.1780 acc=0.7149 val_loss=1.5708 val_acc=0.5608 lr=0.000300
+  [CNN seed=43] Ep 07/50 (24.6s) | loss=1.1278 acc=0.7383 val_loss=1.3439 val_acc=0.6534 lr=0.000300
+  [CNN seed=43] Ep 08/50 (24.6s) | loss=1.0993 acc=0.7525 val_loss=1.2844 val_acc=0.6622 lr=0.000300
+  [CNN seed=43] Ep 09/50 (24.6s) | loss=1.0693 acc=0.7689 val_loss=1.1940 val_acc=0.7088 lr=0.000300
+  [CNN seed=43] Ep 10/50 (24.6s) | loss=1.0406 acc=0.7798 val_loss=1.1102 val_acc=0.7473 lr=0.000300
+  [CNN seed=43] Ep 11/50 (24.6s) | loss=1.0181 acc=0.7909 val_loss=1.1795 val_acc=0.7115 lr=0.000300
+  [CNN seed=43] Ep 12/50 (24.6s) | loss=1.0029 acc=0.8000 val_loss=1.2656 val_acc=0.6878 lr=0.000300
+  [CNN seed=43] Ep 13/50 (24.6s) | loss=0.9939 acc=0.8048 val_loss=1.1731 val_acc=0.7331 lr=0.000300
+  [CNN seed=43] Ep 14/50 (24.6s) | loss=0.9752 acc=0.8108 val_loss=1.1750 val_acc=0.7223 lr=0.000300
+  [CNN seed=43] Ep 15/50 (24.6s) | loss=0.9583 acc=0.8191 val_loss=1.0008 val_acc=0.8054 lr=0.000300
+  [CNN seed=43] Ep 16/50 (24.6s) | loss=0.9443 acc=0.8268 val_loss=1.0714 val_acc=0.7784 lr=0.000300
+  [CNN seed=43] Ep 17/50 (24.6s) | loss=0.9315 acc=0.8307 val_loss=1.1960 val_acc=0.7122 lr=0.000300
+  [CNN seed=43] Ep 18/50 (24.6s) | loss=0.9220 acc=0.8346 val_loss=1.1389 val_acc=0.7507 lr=0.000300
+  [CNN seed=43] Ep 19/50 (24.6s) | loss=0.9090 acc=0.8426 val_loss=1.1168 val_acc=0.7723 lr=0.000300
+  [CNN seed=43] Ep 20/50 (24.6s) | loss=0.8997 acc=0.8460 val_loss=1.0113 val_acc=0.8020 lr=0.000300
+  [CNN seed=43] Ep 21/50 (24.6s) | loss=0.8758 acc=0.8559 val_loss=1.0058 val_acc=0.8041 lr=0.000150
+  [CNN seed=43] Ep 22/50 (24.6s) | loss=0.8694 acc=0.8606 val_loss=1.0509 val_acc=0.7885 lr=0.000150
+  [CNN seed=43] Ep 23/50 (24.6s) | loss=0.8608 acc=0.8641 val_loss=1.0159 val_acc=0.7946 lr=0.000150
+  [CNN seed=43] Ep 24/50 (24.6s) | loss=0.8607 acc=0.8642 val_loss=1.0314 val_acc=0.7892 lr=0.000150
+  [CNN seed=43] Ep 25/50 (24.6s) | loss=0.8517 acc=0.8679 val_loss=1.0327 val_acc=0.7966 lr=0.000150
+  [CNN seed=43] Ep 26/50 (25.0s) | loss=0.8384 acc=0.8761 val_loss=1.0284 val_acc=0.7919 lr=0.000075
+  [CNN seed=43] Ep 27/50 (24.9s) | loss=0.8357 acc=0.8793 val_loss=1.0025 val_acc=0.8122 lr=0.000075
+  [CNN seed=43] Ep 28/50 (25.4s) | loss=0.8284 acc=0.8823 val_loss=1.0736 val_acc=0.7824 lr=0.000075
+  [CNN seed=43] Ep 29/50 (26.0s) | loss=0.8279 acc=0.8820 val_loss=1.0618 val_acc=0.7838 lr=0.000075
+  [CNN seed=43] Ep 30/50 (26.8s) | loss=0.8272 acc=0.8794 val_loss=1.0462 val_acc=0.7905 lr=0.000075
+  [CNN seed=43] Ep 31/50 (26.9s) | loss=0.8199 acc=0.8850 val_loss=1.0335 val_acc=0.7932 lr=0.000075
+  [CNN seed=43] Ep 32/50 (26.2s) | loss=0.8241 acc=0.8834 val_loss=1.0151 val_acc=0.8000 lr=0.000075
+  [CNN seed=43] Ep 33/50 (27.9s) | loss=0.8188 acc=0.8829 val_loss=1.0126 val_acc=0.8014 lr=0.000037
+  [CNN seed=43] Ep 34/50 (27.8s) | loss=0.8109 acc=0.8871 val_loss=1.0124 val_acc=0.8068 lr=0.000037
+  [CNN seed=43] Ep 35/50 (28.1s) | loss=0.8137 acc=0.8865 val_loss=1.0011 val_acc=0.8027 lr=0.000037
+  [CNN seed=43] Ep 36/50 (28.8s) | loss=0.8072 acc=0.8892 val_loss=1.0232 val_acc=0.7993 lr=0.000037
+  [CNN seed=43] Ep 37/50 (31.7s) | loss=0.8098 acc=0.8889 val_loss=1.0118 val_acc=0.8020 lr=0.000037
+  [CNN seed=43] Ep 38/50 (29.4s) | loss=0.8054 acc=0.8907 val_loss=1.0280 val_acc=0.7966 lr=0.000019
+  [CNN seed=43] Ep 39/50 (28.4s) | loss=0.8052 acc=0.8898 val_loss=1.0072 val_acc=0.8074 lr=0.000019
+  [CNN seed=43] Ep 40/50 (28.8s) | loss=0.8028 acc=0.8914 val_loss=1.0035 val_acc=0.8135 lr=0.000019
+  [CNN seed=43] Ep 41/50 (28.3s) | loss=0.8050 acc=0.8899 val_loss=0.9920 val_acc=0.8209 lr=0.000019
+  [CNN seed=43] Ep 42/50 (28.9s) | loss=0.7992 acc=0.8915 val_loss=1.0049 val_acc=0.8101 lr=0.000019
+  [CNN seed=43] Ep 43/50 (28.3s) | loss=0.8018 acc=0.8890 val_loss=0.9941 val_acc=0.8162 lr=0.000019
+  [CNN seed=43] Ep 44/50 (28.4s) | loss=0.8049 acc=0.8909 val_loss=1.0200 val_acc=0.8041 lr=0.000019
+  [CNN seed=43] Ep 45/50 (28.7s) | loss=0.7998 acc=0.8941 val_loss=0.9985 val_acc=0.8149 lr=0.000019
+  [CNN seed=43] Ep 46/50 (27.3s) | loss=0.8034 acc=0.8917 val_loss=1.0094 val_acc=0.8074 lr=0.000019
+  [CNN seed=43] Ep 47/50 (30.1s) | loss=0.8017 acc=0.8918 val_loss=0.9989 val_acc=0.8162 lr=0.000009
+  [CNN seed=43] Ep 48/50 (28.4s) | loss=0.7959 acc=0.8954 val_loss=1.0184 val_acc=0.8041 lr=0.000009
+  [CNN seed=43] Ep 49/50 (28.4s) | loss=0.7966 acc=0.8952 val_loss=1.0050 val_acc=0.8122 lr=0.000009
+  [CNN seed=43] Ep 50/50 (28.3s) | loss=0.7956 acc=0.8962 val_loss=1.0051 val_acc=0.8095 lr=0.000009
+  [CRNN seed=43] Ep 01/50 (31.1s) | loss=1.6928 acc=0.4618 val_loss=1.4454 val_acc=0.6034 lr=0.000300
+  [CRNN seed=43] Ep 02/50 (31.1s) | loss=1.2938 acc=0.6579 val_loss=1.2950 val_acc=0.6709 lr=0.000300
+  [CRNN seed=43] Ep 03/50 (26.6s) | loss=1.1495 acc=0.7293 val_loss=1.2839 val_acc=0.6865 lr=0.000300
+  [CRNN seed=43] Ep 04/50 (26.5s) | loss=1.0429 acc=0.7793 val_loss=1.1875 val_acc=0.7412 lr=0.000300
+  [CRNN seed=43] Ep 05/50 (26.6s) | loss=0.9763 acc=0.8089 val_loss=1.1886 val_acc=0.7507 lr=0.000300
+  [CRNN seed=43] Ep 06/50 (26.6s) | loss=0.9219 acc=0.8374 val_loss=1.2061 val_acc=0.7459 lr=0.000300
+  [CRNN seed=43] Ep 07/50 (26.8s) | loss=0.8697 acc=0.8614 val_loss=1.1020 val_acc=0.7649 lr=0.000300
+  [CRNN seed=43] Ep 08/50 (27.1s) | loss=0.8405 acc=0.8732 val_loss=1.1133 val_acc=0.7736 lr=0.000300
+  [CRNN seed=43] Ep 09/50 (27.8s) | loss=0.8043 acc=0.8899 val_loss=1.1405 val_acc=0.7649 lr=0.000300
+  [CRNN seed=43] Ep 10/50 (27.7s) | loss=0.7750 acc=0.9022 val_loss=1.1648 val_acc=0.7655 lr=0.000300
+  [CRNN seed=43] Ep 11/50 (27.6s) | loss=0.7501 acc=0.9115 val_loss=1.1017 val_acc=0.7723 lr=0.000300
+  [CRNN seed=43] Ep 12/50 (30.3s) | loss=0.7333 acc=0.9213 val_loss=1.1036 val_acc=0.7791 lr=0.000300
+  [CRNN seed=43] Ep 13/50 (31.2s) | loss=0.7141 acc=0.9268 val_loss=1.0614 val_acc=0.7878 lr=0.000300
+  [CRNN seed=43] Ep 14/50 (33.0s) | loss=0.7040 acc=0.9324 val_loss=1.1319 val_acc=0.7595 lr=0.000300
+  [CRNN seed=43] Ep 15/50 (33.3s) | loss=0.6858 acc=0.9411 val_loss=1.0836 val_acc=0.7757 lr=0.000300
+  [CRNN seed=43] Ep 16/50 (31.0s) | loss=0.6763 acc=0.9439 val_loss=1.1147 val_acc=0.7703 lr=0.000300
+  [CRNN seed=43] Ep 17/50 (31.5s) | loss=0.6618 acc=0.9504 val_loss=1.0604 val_acc=0.7892 lr=0.000300
+  [CRNN seed=43] Ep 18/50 (31.2s) | loss=0.6567 acc=0.9528 val_loss=1.0740 val_acc=0.7905 lr=0.000300
+  [CRNN seed=43] Ep 19/50 (31.1s) | loss=0.6478 acc=0.9547 val_loss=1.0632 val_acc=0.8000 lr=0.000300
+  [CRNN seed=43] Ep 20/50 (30.9s) | loss=0.6375 acc=0.9592 val_loss=1.0581 val_acc=0.7946 lr=0.000300
+  [CRNN seed=43] Ep 21/50 (28.4s) | loss=0.6315 acc=0.9606 val_loss=1.0460 val_acc=0.7959 lr=0.000300
+  [CRNN seed=43] Ep 22/50 (29.9s) | loss=0.6212 acc=0.9660 val_loss=1.1014 val_acc=0.7905 lr=0.000300
+  [CRNN seed=43] Ep 23/50 (28.3s) | loss=0.6193 acc=0.9670 val_loss=1.0780 val_acc=0.7770 lr=0.000300
+  [CRNN seed=43] Ep 24/50 (27.1s) | loss=0.6142 acc=0.9676 val_loss=1.0492 val_acc=0.7926 lr=0.000300
+  [CRNN seed=43] Ep 25/50 (27.0s) | loss=0.5907 acc=0.9780 val_loss=1.0334 val_acc=0.8014 lr=0.000150
+  [CRNN seed=43] Ep 26/50 (27.1s) | loss=0.5851 acc=0.9806 val_loss=1.0061 val_acc=0.8081 lr=0.000150
+  [CRNN seed=43] Ep 27/50 (27.0s) | loss=0.5839 acc=0.9815 val_loss=1.0683 val_acc=0.7946 lr=0.000150
+  [CRNN seed=43] Ep 28/50 (26.9s) | loss=0.5794 acc=0.9829 val_loss=1.0684 val_acc=0.7851 lr=0.000150
+  [CRNN seed=43] Ep 29/50 (26.9s) | loss=0.5809 acc=0.9805 val_loss=1.0232 val_acc=0.8047 lr=0.000150
+  [CRNN seed=43] Ep 30/50 (27.0s) | loss=0.5788 acc=0.9816 val_loss=1.0432 val_acc=0.8088 lr=0.000150
+  [CRNN seed=43] Ep 31/50 (26.9s) | loss=0.5713 acc=0.9858 val_loss=1.0465 val_acc=0.7973 lr=0.000150
+  [CRNN seed=43] Ep 32/50 (27.0s) | loss=0.5767 acc=0.9832 val_loss=1.0312 val_acc=0.8068 lr=0.000150
+  [CRNN seed=43] Ep 33/50 (26.9s) | loss=0.5749 acc=0.9834 val_loss=1.0009 val_acc=0.8155 lr=0.000150
+  [CRNN seed=43] Ep 34/50 (26.9s) | loss=0.5734 acc=0.9840 val_loss=1.0315 val_acc=0.8128 lr=0.000150
+  [CRNN seed=43] Ep 35/50 (26.9s) | loss=0.5694 acc=0.9856 val_loss=1.0275 val_acc=0.8020 lr=0.000150
+  [CRNN seed=43] Ep 36/50 (26.9s) | loss=0.5696 acc=0.9859 val_loss=1.0570 val_acc=0.8007 lr=0.000150
+  [CRNN seed=43] Ep 37/50 (26.9s) | loss=0.5713 acc=0.9846 val_loss=1.0264 val_acc=0.8020 lr=0.000150
+  [CRNN seed=43] Ep 38/50 (26.9s) | loss=0.5699 acc=0.9842 val_loss=1.0300 val_acc=0.8128 lr=0.000150
+  [CRNN seed=43] Ep 39/50 (27.0s) | loss=0.5578 acc=0.9899 val_loss=0.9973 val_acc=0.8223 lr=0.000075
+  [CRNN seed=43] Ep 40/50 (27.0s) | loss=0.5563 acc=0.9914 val_loss=0.9991 val_acc=0.8236 lr=0.000075
+  [CRNN seed=43] Ep 41/50 (27.0s) | loss=0.5545 acc=0.9910 val_loss=1.0238 val_acc=0.8176 lr=0.000075
+  [CRNN seed=43] Ep 42/50 (26.9s) | loss=0.5538 acc=0.9912 val_loss=1.0175 val_acc=0.8189 lr=0.000075
+  [CRNN seed=43] Ep 43/50 (26.9s) | loss=0.5555 acc=0.9903 val_loss=1.0254 val_acc=0.8135 lr=0.000075
+  [CRNN seed=43] Ep 44/50 (27.0s) | loss=0.5556 acc=0.9905 val_loss=1.0181 val_acc=0.8128 lr=0.000075
+  [CRNN seed=43] Ep 45/50 (27.0s) | loss=0.5541 acc=0.9910 val_loss=1.0282 val_acc=0.8115 lr=0.000075
+  [CRNN seed=43] Ep 46/50 (26.9s) | loss=0.5519 acc=0.9915 val_loss=1.0358 val_acc=0.8034 lr=0.000037
+  [CRNN seed=43] Ep 47/50 (27.0s) | loss=0.5489 acc=0.9932 val_loss=1.0391 val_acc=0.8095 lr=0.000037
+  [CRNN seed=43] Ep 48/50 (27.1s) | loss=0.5478 acc=0.9938 val_loss=1.0293 val_acc=0.8135 lr=0.000037
+  [CRNN seed=43] Ep 49/50 (27.0s) | loss=0.5481 acc=0.9932 val_loss=1.0151 val_acc=0.8122 lr=0.000037
+  [CRNN seed=43] Ep 50/50 (27.1s) | loss=0.5467 acc=0.9934 val_loss=1.0369 val_acc=0.8128 lr=0.000037
+Seed 43 Deep & Stacking Complete (3413.9s): CNN=82.43% | CRNN=84.46% | Base_Stack=91.22% | Aug_Stack=91.22%
+
+==================== DEEP & STACKING STAGE: SEED 44 ====================
+  Verified augmentation source: 688 training tracks only (0 val/test tracks).
+  Generating fresh training audio augmentations (seed=44, tracks=688)...
+    Augmenting track 200/688 (199.0s)
+    Augmenting track 400/688 (397.8s)
+    Augmenting track 600/688 (604.5s)
+    Augmenting track 688/688 (683.5s)
+  Seed 44 training segments: 6880 orig + 13413 aug = 20293
+  [CNN seed=44] Ep 01/50 (24.5s) | loss=1.8574 acc=0.3774 val_loss=2.2249 val_acc=0.2770 lr=0.000300
+  [CNN seed=44] Ep 02/50 (24.4s) | loss=1.5292 acc=0.5388 val_loss=2.0872 val_acc=0.3872 lr=0.000300
+  [CNN seed=44] Ep 03/50 (24.5s) | loss=1.3692 acc=0.6213 val_loss=1.7241 val_acc=0.4980 lr=0.000300
+  [CNN seed=44] Ep 04/50 (24.5s) | loss=1.2697 acc=0.6687 val_loss=1.5325 val_acc=0.5466 lr=0.000300
+  [CNN seed=44] Ep 05/50 (24.6s) | loss=1.2159 acc=0.6960 val_loss=1.7012 val_acc=0.5216 lr=0.000300
+  [CNN seed=44] Ep 06/50 (24.6s) | loss=1.1581 acc=0.7236 val_loss=1.3510 val_acc=0.6318 lr=0.000300
+  [CNN seed=44] Ep 07/50 (24.6s) | loss=1.1213 acc=0.7438 val_loss=1.2476 val_acc=0.6595 lr=0.000300
+  [CNN seed=44] Ep 08/50 (24.6s) | loss=1.0907 acc=0.7542 val_loss=1.2718 val_acc=0.6601 lr=0.000300
+  [CNN seed=44] Ep 09/50 (24.6s) | loss=1.0568 acc=0.7727 val_loss=1.1926 val_acc=0.7088 lr=0.000300
+  [CNN seed=44] Ep 10/50 (24.6s) | loss=1.0347 acc=0.7854 val_loss=1.2521 val_acc=0.6642 lr=0.000300
+  [CNN seed=44] Ep 11/50 (24.7s) | loss=1.0051 acc=0.7946 val_loss=1.2769 val_acc=0.6716 lr=0.000300
+  [CNN seed=44] Ep 12/50 (24.6s) | loss=0.9846 acc=0.8059 val_loss=1.2343 val_acc=0.6926 lr=0.000300
+  [CNN seed=44] Ep 13/50 (24.6s) | loss=0.9693 acc=0.8163 val_loss=1.1490 val_acc=0.7331 lr=0.000300
+  [CNN seed=44] Ep 14/50 (24.6s) | loss=0.9599 acc=0.8215 val_loss=1.1729 val_acc=0.7142 lr=0.000300
+  [CNN seed=44] Ep 15/50 (24.7s) | loss=0.9386 acc=0.8313 val_loss=1.0572 val_acc=0.7750 lr=0.000300
+  [CNN seed=44] Ep 16/50 (24.7s) | loss=0.9330 acc=0.8302 val_loss=1.0037 val_acc=0.7932 lr=0.000300
+  [CNN seed=44] Ep 17/50 (24.7s) | loss=0.9215 acc=0.8362 val_loss=1.1155 val_acc=0.7514 lr=0.000300
+  [CNN seed=44] Ep 18/50 (24.7s) | loss=0.8990 acc=0.8487 val_loss=1.0812 val_acc=0.7669 lr=0.000300
+  [CNN seed=44] Ep 19/50 (24.7s) | loss=0.8924 acc=0.8486 val_loss=1.0896 val_acc=0.7723 lr=0.000300
+  [CNN seed=44] Ep 20/50 (24.7s) | loss=0.8871 acc=0.8532 val_loss=1.0736 val_acc=0.7682 lr=0.000300
+  [CNN seed=44] Ep 21/50 (24.8s) | loss=0.8753 acc=0.8583 val_loss=0.9663 val_acc=0.8128 lr=0.000300
+  [CNN seed=44] Ep 22/50 (24.7s) | loss=0.8596 acc=0.8648 val_loss=1.0261 val_acc=0.7811 lr=0.000300
+  [CNN seed=44] Ep 23/50 (24.7s) | loss=0.8553 acc=0.8664 val_loss=0.9926 val_acc=0.8027 lr=0.000300
+  [CNN seed=44] Ep 24/50 (24.7s) | loss=0.8518 acc=0.8702 val_loss=1.0368 val_acc=0.7811 lr=0.000300
+  [CNN seed=44] Ep 25/50 (24.7s) | loss=0.8390 acc=0.8745 val_loss=1.0252 val_acc=0.7723 lr=0.000300
+  [CNN seed=44] Ep 26/50 (24.6s) | loss=0.8317 acc=0.8790 val_loss=0.9461 val_acc=0.8250 lr=0.000300
+  [CNN seed=44] Ep 27/50 (24.7s) | loss=0.8214 acc=0.8824 val_loss=0.9820 val_acc=0.8169 lr=0.000300
+  [CNN seed=44] Ep 28/50 (24.7s) | loss=0.8163 acc=0.8855 val_loss=0.9998 val_acc=0.7953 lr=0.000300
+  [CNN seed=44] Ep 29/50 (24.6s) | loss=0.8078 acc=0.8887 val_loss=0.9739 val_acc=0.8101 lr=0.000300
+  [CNN seed=44] Ep 30/50 (24.6s) | loss=0.8020 acc=0.8914 val_loss=0.9772 val_acc=0.8041 lr=0.000300
+  [CNN seed=44] Ep 31/50 (24.6s) | loss=0.7980 acc=0.8925 val_loss=0.9929 val_acc=0.8122 lr=0.000300
+  [CNN seed=44] Ep 32/50 (24.6s) | loss=0.7810 acc=0.9043 val_loss=1.0419 val_acc=0.7818 lr=0.000150
+  [CNN seed=44] Ep 33/50 (24.7s) | loss=0.7709 acc=0.9075 val_loss=0.9570 val_acc=0.8203 lr=0.000150
+  [CNN seed=44] Ep 34/50 (24.6s) | loss=0.7679 acc=0.9059 val_loss=1.0110 val_acc=0.7885 lr=0.000150
+  [CNN seed=44] Ep 35/50 (24.7s) | loss=0.7631 acc=0.9088 val_loss=0.9787 val_acc=0.8074 lr=0.000150
+  [CNN seed=44] Ep 36/50 (24.6s) | loss=0.7576 acc=0.9117 val_loss=0.9728 val_acc=0.8000 lr=0.000150
+  [CNN seed=44] Ep 37/50 (24.6s) | loss=0.7490 acc=0.9164 val_loss=0.9532 val_acc=0.8162 lr=0.000075
+  [CNN seed=44] Ep 38/50 (24.6s) | loss=0.7432 acc=0.9193 val_loss=0.9451 val_acc=0.8257 lr=0.000075
+  [CNN seed=44] Ep 39/50 (24.6s) | loss=0.7449 acc=0.9179 val_loss=0.9345 val_acc=0.8236 lr=0.000075
+  [CNN seed=44] Ep 40/50 (24.6s) | loss=0.7437 acc=0.9184 val_loss=0.9581 val_acc=0.8189 lr=0.000075
+  [CNN seed=44] Ep 41/50 (24.6s) | loss=0.7405 acc=0.9204 val_loss=0.9348 val_acc=0.8297 lr=0.000075
+  [CNN seed=44] Ep 42/50 (24.6s) | loss=0.7392 acc=0.9206 val_loss=0.9520 val_acc=0.8236 lr=0.000075
+  [CNN seed=44] Ep 43/50 (24.6s) | loss=0.7359 acc=0.9238 val_loss=0.9167 val_acc=0.8412 lr=0.000075
+  [CNN seed=44] Ep 44/50 (24.6s) | loss=0.7366 acc=0.9209 val_loss=0.9188 val_acc=0.8439 lr=0.000075
+  [CNN seed=44] Ep 45/50 (24.6s) | loss=0.7391 acc=0.9213 val_loss=0.9213 val_acc=0.8385 lr=0.000075
+  [CNN seed=44] Ep 46/50 (24.6s) | loss=0.7318 acc=0.9258 val_loss=0.9364 val_acc=0.8277 lr=0.000075
+  [CNN seed=44] Ep 47/50 (24.6s) | loss=0.7366 acc=0.9228 val_loss=0.9350 val_acc=0.8297 lr=0.000075
+  [CNN seed=44] Ep 48/50 (24.6s) | loss=0.7325 acc=0.9252 val_loss=0.9321 val_acc=0.8372 lr=0.000075
+  [CNN seed=44] Ep 49/50 (24.6s) | loss=0.7282 acc=0.9282 val_loss=0.9349 val_acc=0.8331 lr=0.000075
+  [CNN seed=44] Ep 50/50 (24.7s) | loss=0.7226 acc=0.9294 val_loss=0.9361 val_acc=0.8270 lr=0.000037
+  [CRNN seed=44] Ep 01/50 (27.0s) | loss=1.6893 acc=0.4709 val_loss=1.3248 val_acc=0.6338 lr=0.000300
+  [CRNN seed=44] Ep 02/50 (27.1s) | loss=1.2945 acc=0.6606 val_loss=1.3772 val_acc=0.6453 lr=0.000300
+  [CRNN seed=44] Ep 03/50 (27.0s) | loss=1.1373 acc=0.7376 val_loss=1.3071 val_acc=0.6831 lr=0.000300
+  [CRNN seed=44] Ep 04/50 (27.0s) | loss=1.0512 acc=0.7759 val_loss=1.3881 val_acc=0.6723 lr=0.000300
+  [CRNN seed=44] Ep 05/50 (26.9s) | loss=0.9884 acc=0.8015 val_loss=1.1906 val_acc=0.7284 lr=0.000300
+  [CRNN seed=44] Ep 06/50 (26.9s) | loss=0.9285 acc=0.8331 val_loss=1.1348 val_acc=0.7453 lr=0.000300
+  [CRNN seed=44] Ep 07/50 (26.9s) | loss=0.8838 acc=0.8521 val_loss=1.2129 val_acc=0.7547 lr=0.000300
+  [CRNN seed=44] Ep 08/50 (26.9s) | loss=0.8457 acc=0.8717 val_loss=1.2316 val_acc=0.7331 lr=0.000300
+  [CRNN seed=44] Ep 09/50 (26.9s) | loss=0.8093 acc=0.8876 val_loss=1.1357 val_acc=0.7811 lr=0.000300
+  [CRNN seed=44] Ep 10/50 (26.9s) | loss=0.7827 acc=0.8995 val_loss=1.0932 val_acc=0.7993 lr=0.000300
+  [CRNN seed=44] Ep 11/50 (26.9s) | loss=0.7630 acc=0.9077 val_loss=1.0989 val_acc=0.7818 lr=0.000300
+  [CRNN seed=44] Ep 12/50 (26.9s) | loss=0.7331 acc=0.9205 val_loss=1.0711 val_acc=0.7959 lr=0.000300
+  [CRNN seed=44] Ep 13/50 (26.9s) | loss=0.7166 acc=0.9284 val_loss=1.0765 val_acc=0.7858 lr=0.000300
+  [CRNN seed=44] Ep 14/50 (26.9s) | loss=0.7087 acc=0.9312 val_loss=1.0916 val_acc=0.7811 lr=0.000300
+  [CRNN seed=44] Ep 15/50 (26.9s) | loss=0.6889 acc=0.9408 val_loss=1.0304 val_acc=0.8068 lr=0.000300
+  [CRNN seed=44] Ep 16/50 (26.9s) | loss=0.6828 acc=0.9420 val_loss=1.0208 val_acc=0.8162 lr=0.000300
+  [CRNN seed=44] Ep 17/50 (27.6s) | loss=0.6698 acc=0.9468 val_loss=1.0445 val_acc=0.8068 lr=0.000300
+  [CRNN seed=44] Ep 18/50 (27.4s) | loss=0.6557 acc=0.9521 val_loss=1.0489 val_acc=0.8068 lr=0.000300
+  [CRNN seed=44] Ep 19/50 (27.4s) | loss=0.6469 acc=0.9560 val_loss=1.1311 val_acc=0.7797 lr=0.000300
+  [CRNN seed=44] Ep 20/50 (27.0s) | loss=0.6443 acc=0.9571 val_loss=1.0883 val_acc=0.7912 lr=0.000300
+  [CRNN seed=44] Ep 21/50 (26.9s) | loss=0.6342 acc=0.9596 val_loss=1.0084 val_acc=0.8155 lr=0.000300
+  [CRNN seed=44] Ep 22/50 (26.9s) | loss=0.6097 acc=0.9708 val_loss=0.9788 val_acc=0.8223 lr=0.000150
+  [CRNN seed=44] Ep 23/50 (27.0s) | loss=0.6025 acc=0.9741 val_loss=0.9942 val_acc=0.8243 lr=0.000150
+  [CRNN seed=44] Ep 24/50 (26.9s) | loss=0.5983 acc=0.9755 val_loss=1.0190 val_acc=0.8209 lr=0.000150
+  [CRNN seed=44] Ep 25/50 (27.0s) | loss=0.5934 acc=0.9777 val_loss=1.0440 val_acc=0.8061 lr=0.000150
+  [CRNN seed=44] Ep 26/50 (27.0s) | loss=0.5952 acc=0.9754 val_loss=1.0115 val_acc=0.8189 lr=0.000150
+  [CRNN seed=44] Ep 27/50 (27.0s) | loss=0.5945 acc=0.9762 val_loss=1.0019 val_acc=0.8257 lr=0.000150
+  [CRNN seed=44] Ep 28/50 (27.0s) | loss=0.5886 acc=0.9785 val_loss=0.9975 val_acc=0.8257 lr=0.000150
+  [CRNN seed=44] Ep 29/50 (27.0s) | loss=0.5874 acc=0.9798 val_loss=1.0463 val_acc=0.8149 lr=0.000150
+  [CRNN seed=44] Ep 30/50 (26.9s) | loss=0.5864 acc=0.9796 val_loss=1.0053 val_acc=0.8236 lr=0.000150
+  [CRNN seed=44] Ep 31/50 (27.0s) | loss=0.5842 acc=0.9795 val_loss=1.0163 val_acc=0.8243 lr=0.000150
+  [CRNN seed=44] Ep 32/50 (26.9s) | loss=0.5819 acc=0.9808 val_loss=0.9960 val_acc=0.8209 lr=0.000150
+  [CRNN seed=44] Ep 33/50 (27.0s) | loss=0.5713 acc=0.9853 val_loss=0.9845 val_acc=0.8264 lr=0.000075
+  [CRNN seed=44] Ep 34/50 (27.0s) | loss=0.5653 acc=0.9882 val_loss=1.0146 val_acc=0.8236 lr=0.000075
+  [CRNN seed=44] Ep 35/50 (27.0s) | loss=0.5717 acc=0.9851 val_loss=0.9768 val_acc=0.8304 lr=0.000075
+  [CRNN seed=44] Ep 36/50 (27.0s) | loss=0.5668 acc=0.9875 val_loss=0.9814 val_acc=0.8257 lr=0.000075
+  [CRNN seed=44] Ep 37/50 (26.9s) | loss=0.5634 acc=0.9889 val_loss=1.0035 val_acc=0.8250 lr=0.000075
+  [CRNN seed=44] Ep 38/50 (27.0s) | loss=0.5627 acc=0.9882 val_loss=0.9959 val_acc=0.8243 lr=0.000075
+  [CRNN seed=44] Ep 39/50 (27.5s) | loss=0.5617 acc=0.9888 val_loss=1.0144 val_acc=0.8169 lr=0.000075
+  [CRNN seed=44] Ep 40/50 (27.2s) | loss=0.5625 acc=0.9880 val_loss=0.9868 val_acc=0.8345 lr=0.000075
+  [CRNN seed=44] Ep 41/50 (27.1s) | loss=0.5599 acc=0.9889 val_loss=0.9851 val_acc=0.8284 lr=0.000075
+  [CRNN seed=44] Ep 42/50 (27.0s) | loss=0.5594 acc=0.9903 val_loss=1.0131 val_acc=0.8196 lr=0.000075
+  [CRNN seed=44] Ep 43/50 (27.1s) | loss=0.5611 acc=0.9884 val_loss=0.9792 val_acc=0.8351 lr=0.000075
+  [CRNN seed=44] Ep 44/50 (27.0s) | loss=0.5584 acc=0.9900 val_loss=0.9730 val_acc=0.8392 lr=0.000075
+  [CRNN seed=44] Ep 45/50 (26.9s) | loss=0.5601 acc=0.9882 val_loss=1.0065 val_acc=0.8230 lr=0.000075
+  [CRNN seed=44] Ep 46/50 (26.9s) | loss=0.5591 acc=0.9889 val_loss=0.9891 val_acc=0.8318 lr=0.000075
+  [CRNN seed=44] Ep 47/50 (26.9s) | loss=0.5561 acc=0.9898 val_loss=0.9785 val_acc=0.8426 lr=0.000075
+  [CRNN seed=44] Ep 48/50 (26.9s) | loss=0.5570 acc=0.9900 val_loss=1.0015 val_acc=0.8209 lr=0.000075
+  [CRNN seed=44] Ep 49/50 (26.9s) | loss=0.5536 acc=0.9908 val_loss=1.0074 val_acc=0.8264 lr=0.000075
+  [CRNN seed=44] Ep 50/50 (26.9s) | loss=0.5567 acc=0.9894 val_loss=0.9921 val_acc=0.8304 lr=0.000075
+Seed 44 Deep & Stacking Complete (3280.9s): CNN=88.51% | CRNN=81.76% | Base_Stack=90.54% | Aug_Stack=91.89%
+
+=== Pipeline Stage 'deep' (seeds=[43, 44]) Finished Successfully ===

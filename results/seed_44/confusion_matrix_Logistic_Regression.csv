@@ -1,0 +1,11 @@
+,blues,classical,country,disco,hiphop,jazz,metal,pop,reggae,rock
+blues,10,1,1,1,0,1,1,0,0,0
+classical,0,15,0,0,0,0,0,0,0,0
+country,2,0,10,0,0,0,0,0,1,2
+disco,1,1,0,6,3,0,0,2,1,1
+hiphop,1,0,0,0,12,0,0,0,2,0
+jazz,0,2,0,0,0,12,0,0,1,0
+metal,0,0,0,0,2,0,11,0,0,1
+pop,0,0,1,0,1,0,0,12,0,0
+reggae,0,0,1,2,0,0,0,0,12,0
+rock,2,0,2,6,0,0,1,1,0,3

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{GTZAN Dataset Cleaning and Unified Track-Level Stratified Split (Seed 42)}
+\label{tab:dataset}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}} >{\raggedright\arraybackslash}p{0.58\columnwidth} r r @{}}
+\toprule
+Stage / Subset & Tracks & 3s Segs \\
+\midrule
+Raw audio files on disk & 999 & -- \\
+Raw 30s CSV metadata rows & 1,000 & -- \\
+\quad Removed: missing from audio folder (\texttt{jazz.00054.wav}) & -1 & -- \\
+\quad Removed: within-genre exact MD5 duplicates & -13 & -- \\
+\quad Removed: cross-genre MD5 pair (\texttt{metal.00058} / \texttt{rock.00016}) & -2 & -- \\
+\midrule
+Cleaned GTZAN dataset (10 genres) & 984 & 9,830 \\
+\quad Training split (70\%) & 688 & 6,870 \\
+\quad Validation split (15\%) & 148 & 1,480 \\
+\quad Test split (15\%) & 148 & 1,480 \\
+\bottomrule
+\end{tabular*}
+\end{table}

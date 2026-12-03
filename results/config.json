@@ -1,0 +1,154 @@
+{
+  "timestamp_utc": "2026-12-02T18:26:18.060584+00:00",
+  "scope": "GTZAN single-label 10-genre classification only (Jamendo, MTAT, MidLevelVGGish excluded)",
+  "git": {
+    "git_commit": "c787487d7e9ea7582c2c2e88ca76754116e4309b",
+    "working_tree_dirty": true
+  },
+  "library_versions": {
+    "python": "3.12.3",
+    "torch": "2.7.1+cu118",
+    "xgboost": "3.4.1",
+    "shap": "0.49.1",
+    "scikit_learn": "1.9.0",
+    "librosa": "0.11.0",
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.1",
+    "seaborn": "0.13.2"
+  },
+  "dataset": {
+    "name": "GTZAN (cleaned)",
+    "cleaned_tracks": 984,
+    "removed_tracks": 16,
+    "split_seed": 42,
+    "split_sizes": {
+      "train": 688,
+      "val": 148,
+      "test": 148,
+      "total": 984
+    },
+    "segment_3s_counts": {
+      "train": 6870,
+      "val": 1480,
+      "test": 1480,
+      "total": 9830
+    }
+  },
+  "features": {
+    "tabular_30s_base_count": 57,
+    "hand_crafted_acoustic_ratio_features": [
+      "ratio_centroid_bandwidth",
+      "ratio_rolloff_zcr",
+      "ratio_inv_tempo_rms_var",
+      "ratio_rms_bandwidth_var",
+      "ratio_mfcc2_var_chroma",
+      "ratio_chroma_mean_var",
+      "ratio_mfcc_diff_centroid_var"
+    ],
+    "mlp_feature_count": 64,
+    "spectrogram_params": {
+      "sr": 22050,
+      "segment_sec": 3.0,
+      "n_fft": 2048,
+      "hop_length": 512,
+      "n_mels": 128
+    },
+    "augmentation_train_only": {
+      "pitch_shift_semitones": [
+        -2,
+        2
+      ],
+      "time_stretch_rate": [
+        0.9,
+        1.1
+      ],
+      "spec_augment": {
+        "freq_mask_max": 15,
+        "time_mask_max": 15
+      }
+    }
+  },
+  "hyperparameters": {
+    "Logistic_Regression": {
+      "max_iter": 1000,
+      "scaler": "MinMaxScaler"
+    },
+    "Random_Forest": {
+      "n_estimators": 100,
+      "scaler": "MinMaxScaler"
+    },
+    "XGBoost_30s": {
+      "n_estimators": 100,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "scaler": "StandardScaler"
+    },
+    "XGBoost_3s": {
+      "search": "RandomizedSearchCV(n_iter=10, cv=3, scoring=f1_macro)",
+      "early_stopping_rounds": 20,
+      "scaler": "MinMaxScaler"
+    },
+    "AcousticRatio_MLP": {
+      "lr": 0.001,
+      "weight_decay": 0.001,
+      "batch_size": 32,
+      "max_epochs": 50,
+      "early_stop_patience": 15,
+      "scaler": "StandardScaler"
+    },
+    "CNN": {
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "max_epochs": 50,
+      "early_stop_patience": 15,
+      "label_smoothing": 0.1
+    },
+    "CRNN": {
+      "lr": 0.0003,
+      "weight_decay": 0.0001,
+      "batch_size": 128,
+      "max_epochs": 50,
+      "early_stop_patience": 15,
+      "label_smoothing": 0.1
+    },
+    "Prob_Averaging": {
+      "rule": "mean(XGBoost_3s, CNN, CRNN) track probs",
+      "fitted_meta_params": 0
+    },
+    "Base_Stacking": {
+      "meta_learner": "LogisticRegression(C=1.0)",
+      "inputs": 30
+    },
+    "Augmented_Stacking": {
+      "meta_learner": "StandardScaler + LogisticRegression(C=0.5)",
+      "inputs": 37
+    },
+    "Base_Stacking_OOF": {
+      "meta_learner": "LogisticRegression(C=1.0)",
+      "inputs": 30,
+      "oof_folds": 3
+    },
+    "Augmented_Stacking_OOF": {
+      "meta_learner": "StandardScaler + LogisticRegression(C=0.5)",
+      "inputs": 37,
+      "oof_folds": 3
+    }
+  },
+  "stacking_protocol": "Base_Stacking / Augmented_Stacking fit on validation set (not OOF); Base_Stacking_OOF / Augmented_Stacking_OOF fit on 3-fold stratified OOF training predictions (688 train tracks; inner 15% core-train holdout for fold early stopping; 0 val/test tracks touched)",
+  "roar_scope": "SHAP ranking computed on training set of tabular XGBoost (57 base features, max_depth=4); ROAR retraining uses max_depth=4 everywhere, evaluated on test set vs 1-permutation-per-seed random feature-ranking baseline (3 across seeds)",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "determinism": {
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false,
+    "dataloader_generator_seeded": true,
+    "remaining_nondeterminism": "PyTorch AdaptiveAvgPool/LSTM backward and XGBoost CUDA hist reductions may exhibit minor floating-point nondeterminism on GPU without torch.use_deterministic_algorithms(True)."
+  },
+  "hardware_device": "NVIDIA GeForce GTX 1650"
+}
